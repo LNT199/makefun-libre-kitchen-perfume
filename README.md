@@ -1,0 +1,15 @@
+# makefun-libre-kitchen-perfume
+
+[![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![entries](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/entries.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![prize](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/prize.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+
+A beginner-friendly kitchen-table perfume recipe inspired by Libre's public notes, with every ingredient weighed in grams for one 20 g bottle. It builds the scent in top, heart and base layers, then lets the blend macerate before a simple strip test checks the balance.
+
+## Run it
+
+```bash
+python main.py
+```
+
+Built for [make.fun](https://make.fun).
